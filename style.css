@@ -1,0 +1,274 @@
+/* Critical Layout CSS - DO NOT REMOVE */
+
+/* Box-sizing reset for predictable dimensions */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Body reset - prevents scrollbars and margins */
+body {
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Container with absolute positioning prevents layout shifts */
+.container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  overflow: hidden;
+  background-color: white;
+}
+
+/* Fixed 50/50 split - no grow/shrink prevents viewport jitter */
+.left-panel,
+.right-panel {
+  flex: 0 0 50%;
+}
+
+/* Left panel fills vertical space for 3D viewport / prerender image */
+.left-panel {
+  height: 100%;
+  position: relative;
+  background-color: #e0e0e0;
+}
+
+/* Right panel scrolls independently of viewport */
+.right-panel {
+  overflow: auto;
+  padding: 20px;
+}
+
+/* Embed container fills left panel completely */
+#embed3DSource {
+  width: 100%;
+  height: 100%;
+}
+
+/* Pre-render image fills left panel same as 3D viewport */
+.prerender-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* UI Styling */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.product-selector {
+  margin-bottom: 20px;
+}
+
+.product-selector label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+select {
+  width: 100%;
+  padding: 10px 40px 10px 15px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23333' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+}
+
+.product-details {
+  margin-top: 20px;
+}
+
+.options-section {
+  margin-bottom: 20px;
+}
+
+.option-label {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+button:hover {
+  background-color: #f5f5f5;
+}
+
+button:focus-visible {
+  outline: 2px solid #4c9ffe;
+  outline-offset: 2px;
+}
+
+.options button.active {
+  border-color: black;
+  background-color: #000;
+  color: white;
+}
+
+.add-to-cart {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.add-to-cart button {
+  border: 1px solid #000;
+  background-color: #000;
+  color: #fff;
+}
+
+.add-to-cart button:hover {
+  background-color: #111;
+}
+
+/* Hybrid Mode Styles */
+
+/* Mode toggle section */
+.mode-section {
+  margin-bottom: 20px;
+}
+
+/* "View in 3D" button - prominent action */
+.view-3d-btn {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1px solid #000;
+  background-color: #000;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background-color 0.15s ease;
+}
+
+.view-3d-btn:hover {
+  background-color: #222;
+}
+
+/* "Back to Gallery" button - subtle, top of right panel */
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.back-btn:hover {
+  background-color: #f5f5f5;
+  border-color: #999;
+}
+
+/* Thumbnail grid for product and angle selectors */
+.thumbnail-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.thumbnail-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px;
+  border: 2px solid #ddd;
+  background-color: #fafafa;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  width: 100px;
+  overflow: hidden;
+}
+
+.thumbnail-btn:hover {
+  border-color: #999;
+  background-color: #f0f0f0;
+}
+
+.thumbnail-btn.active {
+  border-color: #000;
+  box-shadow: 0 0 0 1px #000;
+  background-color: white;
+}
+
+.thumbnail-img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+.thumbnail-label {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  line-height: 1.2;
+  padding: 0 2px 2px;
+}
+
+/* Loading spinner for 3D mode */
+.loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e0e0e0;
+  z-index: 1;
+}
+
+.loading-overlay span {
+  font-size: 18px;
+  color: #666;
+}

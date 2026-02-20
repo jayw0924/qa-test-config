@@ -1,0 +1,428 @@
+{
+  "generated": "2026-02-20T01:31:05.069Z",
+  "configuratorId": "f4877196-4176-4369-8dd9-7da0c7e9ca1f",
+  "environmentId": "f0f33b7f-fb06-4ae4-b348-98beb2627dfe",
+  "totalRenders": 15,
+  "renders": [
+    {
+      "filename": "jfkgl48_front.webp",
+      "productId": "07a8b5c9-aa25-4a5a-aab7-ef89e3901283",
+      "productName": "JFKGL48",
+      "materials": [],
+      "angle": {
+        "name": "front",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.10483932495117,
+          "position": {
+            "x": 13.400934219360352,
+            "y": 324.85223388671875,
+            "z": 89.32292175292969
+          },
+          "rotation": {
+            "horizontal": -92.1710205078125,
+            "vertical": -6.285030364990234
+          }
+        },
+        "isProductSpecific": true
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "msc_front.webp",
+      "productId": "3da5353b-6582-4679-a1e7-24cd87fec7a5",
+      "productName": "MSC",
+      "materials": [],
+      "angle": {
+        "name": "front",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.10483932495117,
+          "position": {
+            "x": 12.440547943115234,
+            "y": 323.9635925292969,
+            "z": 90.67908477783203
+          },
+          "rotation": {
+            "horizontal": -92.1710205078125,
+            "vertical": -6.285030364990234
+          }
+        },
+        "isProductSpecific": true
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "crc-swrk_front.webp",
+      "productId": "4c5d4c03-af0f-4265-a551-0b56f85e30d8",
+      "productName": "CRC-SWRK",
+      "materials": [],
+      "angle": {
+        "name": "front",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.10483932495117,
+          "position": {
+            "x": 9.280244827270508,
+            "y": 271.9942626953125,
+            "z": 74.09557342529297
+          },
+          "rotation": {
+            "horizontal": -92.1710205078125,
+            "vertical": -6.285030364990234
+          }
+        },
+        "isProductSpecific": true
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "cnhzc-sw_front.webp",
+      "productId": "da8e4a14-75e4-4211-8c4c-42c2f588d634",
+      "productName": "CNHZC-SW",
+      "materials": [],
+      "angle": {
+        "name": "front",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.10483932495117,
+          "position": {
+            "x": 11.912271499633789,
+            "y": 334.33807373046875,
+            "z": 96.47093963623047
+          },
+          "rotation": {
+            "horizontal": -92.1710205078125,
+            "vertical": -6.285030364990234
+          }
+        },
+        "isProductSpecific": true
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "msc-20_front.webp",
+      "productId": "ded47dbe-34f2-48e6-9189-fe8460612f06",
+      "productName": "MSC-20",
+      "materials": [],
+      "angle": {
+        "name": "front",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.10483932495117,
+          "position": {
+            "x": 12.278076171875,
+            "y": 335.77294921875,
+            "z": 94.31654357910156
+          },
+          "rotation": {
+            "horizontal": -92.1710205078125,
+            "vertical": -6.285030364990234
+          }
+        },
+        "isProductSpecific": true
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "jfkgl48_angle.webp",
+      "productId": "07a8b5c9-aa25-4a5a-aab7-ef89e3901283",
+      "productName": "JFKGL48",
+      "materials": [],
+      "angle": {
+        "name": "angle",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.10483169555664,
+          "position": {
+            "x": -254.868896484375,
+            "y": 277.8116760253906,
+            "z": 110.71634674072266
+          },
+          "rotation": {
+            "horizontal": -47.515438079833984,
+            "vertical": -8.064390182495117
+          }
+        },
+        "isProductSpecific": true
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "msc_angle.webp",
+      "productId": "3da5353b-6582-4679-a1e7-24cd87fec7a5",
+      "productName": "MSC",
+      "materials": [],
+      "angle": {
+        "name": "angle",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.10483169555664,
+          "position": {
+            "x": -254.81996154785156,
+            "y": 277.7582092285156,
+            "z": 111.2309799194336
+          },
+          "rotation": {
+            "horizontal": -47.515438079833984,
+            "vertical": -8.064390182495117
+          }
+        },
+        "isProductSpecific": true
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "crc-swrk_angle.webp",
+      "productId": "4c5d4c03-af0f-4265-a551-0b56f85e30d8",
+      "productName": "CRC-SWRK",
+      "materials": [],
+      "angle": {
+        "name": "angle",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -254.49302673339844,
+            "y": 277.4012451171875,
+            "z": 114.64136505126953
+          },
+          "rotation": {
+            "horizontal": -47.515438079833984,
+            "vertical": -8.064390182495117
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "cnhzc-sw_angle.webp",
+      "productId": "da8e4a14-75e4-4211-8c4c-42c2f588d634",
+      "productName": "CNHZC-SW",
+      "materials": [],
+      "angle": {
+        "name": "angle",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -254.49302673339844,
+            "y": 277.4012451171875,
+            "z": 114.64136505126953
+          },
+          "rotation": {
+            "horizontal": -47.515438079833984,
+            "vertical": -8.064390182495117
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "msc-20_angle.webp",
+      "productId": "ded47dbe-34f2-48e6-9189-fe8460612f06",
+      "productName": "MSC-20",
+      "materials": [],
+      "angle": {
+        "name": "angle",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -254.49302673339844,
+            "y": 277.4012451171875,
+            "z": 114.64136505126953
+          },
+          "rotation": {
+            "horizontal": -47.515438079833984,
+            "vertical": -8.064390182495117
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "jfkgl48_side.webp",
+      "productId": "07a8b5c9-aa25-4a5a-aab7-ef89e3901283",
+      "productName": "JFKGL48",
+      "materials": [],
+      "angle": {
+        "name": "side",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -349.7400207519531,
+            "y": 6.797212600708008,
+            "z": 76.20284271240234
+          },
+          "rotation": {
+            "horizontal": -1.4346781969070435,
+            "vertical": -3.082183599472046
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "msc_side.webp",
+      "productId": "3da5353b-6582-4679-a1e7-24cd87fec7a5",
+      "productName": "MSC",
+      "materials": [],
+      "angle": {
+        "name": "side",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -349.7400207519531,
+            "y": 6.797212600708008,
+            "z": 76.20284271240234
+          },
+          "rotation": {
+            "horizontal": -1.4346781969070435,
+            "vertical": -3.082183599472046
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "crc-swrk_side.webp",
+      "productId": "4c5d4c03-af0f-4265-a551-0b56f85e30d8",
+      "productName": "CRC-SWRK",
+      "materials": [],
+      "angle": {
+        "name": "side",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -349.7400207519531,
+            "y": 6.797212600708008,
+            "z": 76.20284271240234
+          },
+          "rotation": {
+            "horizontal": -1.4346781969070435,
+            "vertical": -3.082183599472046
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "cnhzc-sw_side.webp",
+      "productId": "da8e4a14-75e4-4211-8c4c-42c2f588d634",
+      "productName": "CNHZC-SW",
+      "materials": [],
+      "angle": {
+        "name": "side",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -349.7400207519531,
+            "y": 6.797212600708008,
+            "z": 76.20284271240234
+          },
+          "rotation": {
+            "horizontal": -1.4346781969070435,
+            "vertical": -3.082183599472046
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    },
+    {
+      "filename": "msc-20_side.webp",
+      "productId": "ded47dbe-34f2-48e6-9189-fe8460612f06",
+      "productName": "MSC-20",
+      "materials": [],
+      "angle": {
+        "name": "side",
+        "camera": {
+          "mode": "orbit",
+          "fov": 34.104835510253906,
+          "position": {
+            "x": -349.7400207519531,
+            "y": 6.797212600708008,
+            "z": 76.20284271240234
+          },
+          "rotation": {
+            "horizontal": -1.4346781969070435,
+            "vertical": -3.082183599472046
+          }
+        },
+        "isProductSpecific": false
+      },
+      "format": "image/webp",
+      "resolution": {
+        "width": 3600,
+        "height": 2400
+      }
+    }
+  ]
+}
